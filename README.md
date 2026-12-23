@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/vineet-b23">
     <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=263B50&label=PROFILE+VIEWS" />
   </a>
   &nbsp;
