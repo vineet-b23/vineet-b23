@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/vineet-b23">
-    <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=263B50&label=PROFILE+VIEWS" />
+    <img src="https://komarev.com/ghpvc/?username=vineet-b23&style=flat-square&color=263B50&label=PROFILE+VIEWS" />
   </a>
   &nbsp;
   <img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=flat-square&color=263B50&labelColor=090E17&label=FOLLOWERS" />
