@@ -1,169 +1,192 @@
-<!-- ═══════════════ CINEMATIC HEADER ═══════════════ -->
+<!-- VINEET B | GITHUB PROFILE -->
 
-<p align="center">
-  <img src="assets/banner.gif" width="100%" alt="Vineet - Cinematic Banner"/>
-</p>
+<div align="center">
 
-<h3 align="center">SOFTWARE ENGINEERING · AI/ML · RESEARCH</h3>
+<img src="./assets/banner.gif" alt="Vineet B | Software Engineering and Research" width="100%"/>
 
-<p align="center">
-  <i>"Somewhere between curiosity and creation, something extraordinary happens."</i>
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vineet-b23&style=for-the-badge&color=17283D&label=VISITORS"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/vineet-b23?style=for-the-badge&logo=github&logoColor=C5D0DC&label=FOLLOWERS&color=17283D"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/stars/vineet-b23?style=for-the-badge&logo=github&logoColor=C5D0DC&label=STARS&color=17283D"/>
-</p>
+### SOFTWARE ENGINEERING / INTELLIGENT SYSTEMS / RESEARCH
 
----
+*Curiosity is the leap of thought beyong probability*
 
-### 01 / THE PERSON BEHIND THE CODE
+<br/>
 
-I'm Vineet — an Integrated M.Tech Software Engineering student, developer, and aspiring researcher interested in the intersection of intelligent systems and computational thinking.
+[PORTFOLIO](https://vineet-b.vercel.app) &nbsp;·&nbsp;
+[LINKEDIN](https://www.linkedin.com/in/vineet-b-vitchennai/) &nbsp;·&nbsp;
+[REPOSITORIES](https://github.com/vineet-b23?tab=repositories)
 
-I enjoy exploring problems that demand more than conventional solutions, experimenting with emerging technologies, and turning research ideas into working systems.
+</div>
 
-**Currently exploring**
-
-- Artificial Intelligence & Machine Learning
-- Retrieval-Augmented Generation (RAG)
-- Federated Learning & Distributed Intelligence
-- Knowledge Graphs and Information Retrieval
-- Quantum Computing & Scientific Computing
-- Cybersecurity and Digital Forensics
-
-**Currently:** Learning. Experimenting. Researching. Building.
+<br/>
 
 ---
 
-### 02 / THE TOOLKIT
+## 01 / THE PERSON BEHIND THE CODE
 
-<p align="center"><b>LANGUAGES & DEVELOPMENT</b></p>
+Hello, I'm **Vineet B**.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,dart,html,css,sql&theme=dark" />
-</p>
+An Integrated M.Tech Software Engineering student at
+**Vellore Institute of Technology, Chennai**, with an interest
+in research-driven software development and intelligent systems.
 
-<p align="center"><b>FRAMEWORKS & ENVIRONMENTS</b></p>
+I enjoy working at the intersection of theory and implementation,
+where complex ideas become computational experiments, prototypes,
+and working software.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,react,vscode,git,github,linux,kali,jupyter&theme=dark" />
-</p>
+My interests extend across artificial intelligence, scientific
+computing, quantum information, and cybersecurity.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white"/>
-</p>
+> I believe the most interesting problems begin with better questions,
+> not necessarily better answers.
 
-<p align="center"><b>LIBRARIES & SCIENTIFIC ECOSYSTEM</b></p>
+**Current state:** Learning · Experimenting · Researching · Building
 
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
-</p>
+<br/>
 
-<p align="center"><b>RESEARCH & TECHNICAL DOMAINS</b></p>
+## 02 / RESEARCH DIRECTIONS
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine_Learning-263B50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/RAG-263B50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Federated_Learning-263B50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Quantum_Computing-263B50?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-263B50?style=flat-square"/>
-</p>
+My interests span several connected areas of computing.
 
----
+| DOMAIN | AREAS OF INTEREST |
+|:---|:---|
+| **Artificial Intelligence** | Machine Learning, RAG, Intelligent Systems |
+| **Distributed Intelligence** | Federated Learning, Distributed Computing |
+| **Knowledge Systems** | Knowledge Graphs, Information Retrieval |
+| **Quantum Computing** | Quantum Error Correction, Decoding Algorithms |
+| **Scientific Computing** | Numerical Methods, Computational Simulations |
+| **Cybersecurity** | Security Research, Digital Forensics |
 
-### 03 / SELECTED WORK & EXPERIMENTS
+These represent areas of active exploration and learning,
+rather than a claim of expertise in every domain.
 
-<p align="center"><i>Different disciplines. Different problems. One curious mind.</i></p>
+<br/>
 
-<p align="center">
-  <a href="https://github.com/vineet-b23/sparse-blossom-reproduction">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vineet-b23&repo=sparse-blossom-reproduction&hide_border=true&bg_color=090E17&title_color=91B7D5&text_color=C5D0DC&icon_color=91B7D5"/>
-  </a>
-  <a href="https://github.com/vineet-b23/High-wing-utility-UAV">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vineet-b23&repo=High-wing-utility-UAV&hide_border=true&bg_color=090E17&title_color=91B7D5&text_color=C5D0DC&icon_color=91B7D5"/>
-  </a>
-  <a href="https://github.com/vineet-b23/cosmic-web-simulation">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vineet-b23&repo=cosmic-web-simulation&hide_border=true&bg_color=090E17&title_color=91B7D5&text_color=C5D0DC&icon_color=91B7D5"/>
-  </a>
-</p>
+## 03 / SELECTED WORK
 
-<p align="center">
-  <a href="https://github.com/vineet-b23?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-17283D?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+*A collection of experiments, implementations, and explorations.*
+
+### I. Sparse Blossom Reproduction
+
+**Quantum Error Correction · Scientific Computing · Python**
+
+Reproducing and exploring quantum error-correction decoding mechanisms, with an emphasis on surface codes, algorithmic behaviour, and benchmarking.
+
+[EXPLORE PROJECT →](https://github.com/vineet-b23/sparse-blossom-reproduction)
 
 ---
 
-### 04 / THE NUMBERS
+### II. High-Wing Utility UAV
 
-<p align="center"><i>A little insight into the work behind the scenes.</i></p>
+**Aerospace · Engineering Design · Computational Exploration**
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vineet-b23&show_icons=true&include_all_commits=true&hide_border=true&bg_color=090E17&title_color=91B7D5&text_color=C5D0DC&icon_color=91B7D5&rank_icon=github"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vineet-b23&layout=compact&langs_count=8&hide_border=true&bg_color=090E17&title_color=91B7D5&text_color=C5D0DC"/>
-</p>
+Exploring the conceptual design of a high-wing utility UAV through aerospace engineering principles and computational design.
 
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=vineet-b23&theme=transparent&hide_border=true&ring=91B7D5&fire=C5D0DC&currStreakLabel=91B7D5&sideLabels=C5D0DC&dates=8996A5&currStreakNum=E5EDF5&sideNums=E5EDF5"/>
-</p>
-
-<p align="center">
-  <img width="49%" src="https://img.shields.io/github/repos/vineet-b23/vineet-b23?style=flat-square&label=Profile%20Repository&color=263B50"/>
-  <img width="49%" src="https://img.shields.io/github/last-commit/vineet-b23/sparse-blossom-reproduction?style=flat-square&label=Latest%20Research%20Project&color=263B50"/>
-</p>
+[EXPLORE PROJECT →](https://github.com/vineet-b23/High-wing-utility-UAV)
 
 ---
 
-### 05 / ACTIVITY TIMELINE
+### III. Cosmic Web Simulation
 
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=vineet-b23&bg_color=090E17&color=91B7D5&line=557D9C&point=E5EDF5&area=true&hide_border=true&custom_title=THE%20CONTRIBUTION%20CHRONICLES"/>
-</p>
+**Computational Science · Simulation · Scientific Visualization**
 
----
+Simulating and visualising large-scale cosmic structures through computational models and scientific visualisation.
 
-### 06 / BEYOND THE REPOSITORIES
+[EXPLORE PROJECT →](https://github.com/vineet-b23/cosmic-web-simulation)
 
-I believe engineering is as much about asking better questions as it is about writing better code.
+<br/>
 
-I'm always interested in meaningful collaborations, research discussions, unconventional ideas, and projects that challenge the way we think.
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/vineet-b-vitchennai/">
-    <img src="https://img.shields.io/badge/LINKEDIN-17283D?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/vineet-b23">
-    <img src="https://img.shields.io/badge/GITHUB-17283D?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  &nbsp;
-  <a href="https://vineet-b.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-17283D?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-</p>
+[VIEW ALL REPOSITORIES →](https://github.com/vineet-b23?tab=repositories)
+
+</div>
+
+<br/>
 
 ---
 
-<p align="center">
-  <i>"The universe is under no obligation to make sense to you."</i>
-</p>
+## 04 / CONTRIBUTION ACTIVITY
 
-<p align="center">
-  <sub>Still a work in progress. Just like the person behind it.</sub>
-</p>
+*An evolving record of experiments, implementations, and development.*
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:344B60,50:17283D,100:090E17"/>
-</p>
+<div align="center">
+
+<img src="./assets/contribution-activity.svg" alt="GitHub contribution activity" width="100%"/>
+
+</div>
+
+<br/>
+
+## 05 / THE TECHNICAL TOOLKIT
+
+The languages, environments, and scientific tools
+I use or explore across projects.
+
+**LANGUAGES**
+
+`Python` · `C` · `C++` · `Java` · `JavaScript` · `Dart` · `HTML` · `CSS` · `SQL`
+
+**DEVELOPMENT**
+
+`Flutter` · `React` · `Git` · `GitHub` · `Linux` · `VS Code` · `Jupyter` · `Google Colab`
+
+**SCIENTIFIC COMPUTING**
+
+`NumPy` · `Pandas` · `SciPy` · `Matplotlib` · `Scikit-learn`
+
+**SECURITY ENVIRONMENTS**
+
+`Kali Linux` · `Wireshark` · `Burp Suite`
+
+<br/>
+
+## 06 / CURRENTLY EXPLORING
+
+Some of the questions and technologies shaping my learning:
+
+- How can intelligent systems retrieve and reason over knowledge?
+- How can distributed learning improve privacy and collaboration?
+- How can quantum error-correction algorithms be implemented and evaluated?
+- How can numerical simulations help us investigate physical systems?
+- How can security research translate into practical engineering?
+
+My approach is iterative:
+
+**Study → Experiment → Implement → Evaluate → Document**
+
+<br/>
+
+## 07 / BEYOND THE REPOSITORIES
+
+Engineering, to me, has never been confined to a single discipline.
+
+Whether it's software, an aircraft, a vessel, or an intelligent system, I'm fascinated by the principles that make complex things work.
+
+I enjoy exploring unfamiliar domains, connecting ideas across disciplines, and approaching problems from perspectives that aren't always conventional.
+
+I believe there's more to engineering than mastering one discipline.
+
+**There's an entire world to figure out.**
+
+<br/>
+
+<div align="center">
+
+### LET'S CONNECT
+
+[LinkedIn](https://www.linkedin.com/in/vineet-b-vitchennai/)
+&nbsp;·&nbsp;
+[Portfolio](https://vineet-b.vercel.app)
+&nbsp;·&nbsp;
+[GitHub](https://github.com/vineet-b23)
+
+<br/>
+
+---
+
+*"The universe is under no obligation to make sense to you."*
+
+<br/>
+
+</div>
